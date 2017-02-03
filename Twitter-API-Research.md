@@ -28,3 +28,6 @@
 ```
 
 - .text = the text of the tweet
+```javascript
+"text":"Tweet Button, Follow Button, and Web Intents javascript now support SSL http:\/\/t.co\/9fbA0oYy ^TS"
+```
