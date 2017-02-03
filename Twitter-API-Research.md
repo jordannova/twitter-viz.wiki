@@ -1,7 +1,17 @@
 [Tweet Object Documentation](https://dev.twitter.com/overview/api/tweets)
 - .coordinates = Location by coordinates
+```javascript
+"coordinates":
+{
+    "coordinates":
+    [
+        -75.14310264,
+        40.05701649
+    ],
+    "type":"Point"
+}
+```
 - .place = more specific geographic information "place":
-
 ```json
 "place":
 {
