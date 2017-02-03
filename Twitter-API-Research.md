@@ -2,7 +2,7 @@
 - .coordinates = Location by coordinates
 - .place = more specific geographic information "place":
 
-```javascript
+```json
 "place":
 {
     "attributes":{},
