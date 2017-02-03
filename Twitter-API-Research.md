@@ -1,4 +1,5 @@
 [Twitter Application / User Authentication](https://dev.twitter.com/oauth/application-only)
+
 The application-only auth flow follows these steps:
 
 - An application encodes its consumer key and secret into a specially encoded set of credentials.
