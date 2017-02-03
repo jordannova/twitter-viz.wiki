@@ -1,6 +1,7 @@
 [Tweet Object Documentation](https://dev.twitter.com/overview/api/tweets)
 - .coordinates = Location by coordinates
 - .place = more specific geographic information "place":
+
 `"place":
 {
     "attributes":{},
@@ -23,4 +24,5 @@
      "place_type":"city",
      "url": "http://api.twitter.com/1/geo/id/01fbe706f872cb32.json"
 }`
+
 - .text = the text of the tweet
