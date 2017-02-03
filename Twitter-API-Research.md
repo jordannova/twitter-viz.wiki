@@ -2,7 +2,8 @@
 - .coordinates = Location by coordinates
 - .place = more specific geographic information "place":
 
-`"place":
+```javascript
+"place":
 {
     "attributes":{},
      "bounding_box":
@@ -23,6 +24,7 @@
      "name":"Washington",
      "place_type":"city",
      "url": "http://api.twitter.com/1/geo/id/01fbe706f872cb32.json"
-}`
+}
+```
 
 - .text = the text of the tweet
