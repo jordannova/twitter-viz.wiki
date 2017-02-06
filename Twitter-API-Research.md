@@ -53,3 +53,7 @@ The application-only auth flow follows these steps:
 ```javascript
 "text":"Tweet Button, Follow Button, and Web Intents javascript now support SSL http:\/\/t.co\/9fbA0oYy ^TS"
 ```
+
+```
+https://dev.twitter.com/rest/public/rate-limits
+```
