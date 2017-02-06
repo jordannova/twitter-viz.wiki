@@ -61,3 +61,4 @@ The application-only auth flow follows these steps:
 [Working Through Multiple Pages of Results](https://dev.twitter.com/rest/public/timelines)
 
 * Applications which use both the max_id and since_id parameters correctly minimize the amount of redundant data they fetch and process, while retaining the ability to iterate over the entire available contents of a timeline.
+*use since_id and max_id (var max_id = tweets.search_metadata.max_id; var since_id = tweets[99].id;)
