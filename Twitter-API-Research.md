@@ -54,6 +54,10 @@ The application-only auth flow follows these steps:
 "text":"Tweet Button, Follow Button, and Web Intents javascript now support SSL http:\/\/t.co\/9fbA0oYy ^TS"
 ```
 
-```
-https://dev.twitter.com/rest/public/rate-limits
-```
+[Search Parameters](https://dev.twitter.com/rest/reference/get/search/tweets)
+
+[Twitter Rate Limits (every 15 minutes execute # of searches)](https://dev.twitter.com/rest/public/rate-limits)
+
+[Working Through Multiple Pages of Results](https://dev.twitter.com/rest/public/timelines)
+
+* 
